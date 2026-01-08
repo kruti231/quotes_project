@@ -12,6 +12,17 @@ Requirements Covered:
 ✔ Search and pagination added
 
 --------------------------------------------------
+⚙️ Technologies Used
+
+Python 3
+Requests
+BeautifulSoup
+Pandas
+SQLite
+Django
+HTML & CSS
+
+----------------------------------------------------
 
 How to Run Project
 
