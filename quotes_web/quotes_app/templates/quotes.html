@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Quotes</title>
+    <style>
+        body { font-family: Arial; background: #f2f2f2; }
+        .card {
+            background: white;
+            padding: 15px;
+            margin: 10px;
+            border-radius: 8px;
+        }
+        a { color: blue; }
+    </style>
+</head>
+<body>
+    <h2 align="center">📜 Quotes Scraper</h2>
+
+    {% for q in quotes %}
+    <div class="card">
+        <p><b>Quote:</b> {{ q.quote }}</p>
+        <p><b>Author:</b> {{ q.author }}</p>
+        <p><b>Tags:</b> {{ q.tags }}</p>
+        <p>
+            <a href="{{ q.author_profile }}" target="_blank">
+                View Author Profile
+            </a>
+        </p>
+    </div>
+    {% endfor %}
+
+</body>
+</html>
